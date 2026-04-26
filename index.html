@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BBQ Delight - Dining Billing System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>  
+  <header>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" target="_blank">Menu</a></li> <!-- Opens in a new tab -->
+        <li><a href="#about">About</a></li>
+        <li><a href="#reservation">Reserve</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h2>Grill. Eat. Repeat.</h2>
+      <p>Unlimited Buffet | Live Grill | Desserts Galore</p>
+      <a href="#reservation" class="btn">Book a Table</a>
+    </div>
+  </section>
+
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="card">
+        <img src="grill2.png" alt="Grill" style="width: 200%; height: 50%;">
+        <h3>Live Grill</h3>
+        <p>Veg & Non-Veg starters grilled at your table.</p>
+      </div>
+      <div class="card">
+        <img src="buffet.png" alt="Buffet" style="width: 200%; height: 50%;">
+        <h3>Buffet Spread</h3>
+        <p>Indian, Chinese, and Continental cuisines.</p>
+      </div>
+      <div class="card">
+        <img src="DE.png" alt="Delicious Desserts" style="width: 200%; height: 50%;">
+        <h3>Desserts</h3>
+        <p>Live kulfi, pastries, ice creams & more.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>At BBQ Delight, we bring you a dining experience with unlimited starters, buffet, and desserts. Enjoy grilling at your table, lively ambiance, and mouth-watering cuisines from around the world.</p>
+  </section>
+
+  <section id="reservation">
+    <h2>Reserve a Table</h2>
+    <form id="reservationForm">
+      <input type="text" placeholder="Your Name" required />
+      <input type="date" required />
+      <input type="time" required />
+      <input type="number" placeholder="No. of Guests" min="1" required />
+      <button type="submit">Reserve Now</button>
+    </form>
+  </section>
+
+  <div id="reservationModal" class="modal">
+    <div class="modal-content">
+      <p>Your table has been reserved! 🎉</p>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 BBQ Delight. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
