@@ -54,18 +54,20 @@
 
   <section id="reservation">
     <h2>Reserve a Table</h2>
-    <form id="reservationForm">
-      <input type="text" placeholder="Your Name" required />
-      <input type="date" required />
-      <input type="time" required />
-      <input type="number" placeholder="No. of Guests" min="1" required />
+    <form id="reservationForm" novalidate>
+      <input type="text" name="name" placeholder="Your Name" maxlength="100" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <input type="date" name="date" required />
+      <input type="time" name="time" required />
+      <input type="number" name="guests" placeholder="No. of Guests" min="1" max="50" required />
       <button type="submit">Reserve Now</button>
+      <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
     </form>
   </section>
 
   <div id="reservationModal" class="modal">
     <div class="modal-content">
-      <p>Your table has been reserved! 🎉</p>
+      <p>Your table has been reserved!</p>
     </div>
   </div>
 
@@ -74,6 +76,5 @@
   </footer>
 
   <script src="script.js"></script>
-  <script src="scripts/app.js"></script>
 </body>
 </html>
