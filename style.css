@@ -242,6 +242,25 @@ footer p {
   z-index: 1000;
 }
 
+.modal.show {
+  display: flex; /* Shown when a reservation succeeds */
+}
+
+/* Inline form feedback message */
+.form-message {
+  min-height: 1.2rem;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+.form-message.error {
+  color: #c62828;
+}
+
+.form-message.success {
+  color: #2e7d32;
+}
+
 .modal-content {
   background: #fff;
   padding: 2rem;
